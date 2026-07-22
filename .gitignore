@@ -1,0 +1,21 @@
+# Obsidian
+.obsidian/
+.trash/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# AI session data
+.claudian/
+
+# Duplicate/conflict files
+* 1.md
+* 1.canvas
+
+# Untitled/new empty files
+未命名.*
+
+# Editor
+*.swp
+*.swo

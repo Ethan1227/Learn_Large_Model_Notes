@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"title-node","x":320,"y":40,"width":560,"height":100,"type":"text","text":"# 🗓️ 2026-07-15 工作日志\n\n---\n今日工作总结"},
+		{"id":"completed-node","x":40,"y":200,"width":370,"height":230,"type":"text","text":"## ✅ 今日完成\n\n- [x] Obsidian 仓库初始化与目录结构搭建\n- [x] 建立第一个笔记 `欢迎.md` 和 `Obsidian.md`\n- [x] 创建 [[2026-07-16]] 笔记，并与 `Obsidian.md` 建立双向链接\n- [x] 学习 Obsidian 基础操作：Wiki 链接、标签、Markdown 语法"},
+		{"id":"details-title","x":460,"y":200,"width":370,"height":80,"type":"text","text":"## 📂 工作详情\n\n展开说明今日各项工作的具体内容"},
+		{"id":"plan-node","x":880,"y":200,"width":370,"height":230,"type":"text","text":"## 📝 明日计划\n\n1. 完善笔记模板，建立统一 Frontmatter 格式\n2. 探索 Obsidian 社区插件生态\n3. 建立分类文件夹结构（Projects / Areas / Resources）"},
+		{"id":"init-node","x":460,"y":320,"width":370,"height":120,"type":"text","text":"### 🔧 仓库初始化\n\n- 完成了新仓库的基础配置\n- 熟悉了 Obsidian 的界面布局和核心插件\n- 为后续知识管理打下基础"},
+		{"id":"notes-node","x":460,"y":480,"width":370,"height":120,"type":"text","text":"### 📄 笔记系统搭建\n\n- 创建了欢迎笔记，作为 vault 的入口\n- 在 `Obsidian.md` 中记录使用技巧\n- 建立了日期笔记之间的链接关系，开始实践 Daily Notes 工作流"},
+		{"id":"graph-node","x":460,"y":640,"width":370,"height":120,"type":"text","text":"### 🔗 链接与图谱\n\n- 测试了 Wiki 链接 `[[ ]]` 功能\n- 验证了图谱视图（Graph View）中的节点关系\n- 确认双向链接自动建立，知识网络初具雏形"},
+		{"id":"issues-node","x":250,"y":820,"width":700,"height":170,"type":"text","text":"## ⚠️ 遇到问题 & 解决\n\n| 问题 | 解决方式 |\n|------|---------|\n| 初始空仓库没有笔记模板 | 手动创建笔记模板 |\n| 链接预览不显示 | 开启核心插件「页面预览」 |\n\n> 所有问题已解决，仓库已可正常使用"},
+		{"id":"footer-node","x":400,"y":1050,"width":400,"height":60,"type":"text","text":"*写于 2026-07-15 晚*"}
+	],
+	"edges":[
+		{"id":"e-title-completed","fromNode":"title-node","fromSide":"bottom","toNode":"completed-node","toSide":"top"},
+		{"id":"e-title-details","fromNode":"title-node","fromSide":"bottom","toNode":"details-title","toSide":"top"},
+		{"id":"e-title-plan","fromNode":"title-node","fromSide":"bottom","toNode":"plan-node","toSide":"top"},
+		{"id":"e-details-init","fromNode":"details-title","fromSide":"bottom","toNode":"init-node","toSide":"top"},
+		{"id":"e-init-notes","fromNode":"init-node","fromSide":"bottom","toNode":"notes-node","toSide":"top"},
+		{"id":"e-notes-graph","fromNode":"notes-node","fromSide":"bottom","toNode":"graph-node","toSide":"top"},
+		{"id":"e-completed-issues","fromNode":"completed-node","fromSide":"bottom","toNode":"issues-node","toSide":"left"},
+		{"id":"e-graph-issues","fromNode":"graph-node","fromSide":"bottom","toNode":"issues-node","toSide":"top"},
+		{"id":"e-plan-issues","fromNode":"plan-node","fromSide":"bottom","toNode":"issues-node","toSide":"right"}
+	]
+}
